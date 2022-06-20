@@ -1,2 +1,3 @@
-# Prototype setup
+You can download the fritzing project [here](https://github.com/neotje/OCG/blob/main/docs/hardware/prototype_setup.fzz).
+
 ![](https://github.com/neotje/OCG/blob/main/docs/hardware/prototype_setup_bb.png)
